@@ -1,65 +1,36 @@
-<h2 align="center">AI Developer Tools</h2>
+<h2 align="center">Altazi Labs</h2>
 
-<p align="center">Building tools that connect AI agents to real knowledge and instant publishing.</p>
+<p align="center">Building AI tools that ship.</p>
 
 ---
 
-### Projects
+### Products
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Product | Description | Link |
+|---------|-------------|------|
+| **UseCortex** | Encrypted knowledge base + AI memory for coding agents | [![usecortex.net](https://img.shields.io/badge/usecortex.net-5046e5?style=flat)](https://usecortex.net) |
+| **ChatPipe** | Publish live web pages from your AI agent | [![chatpipe.net](https://img.shields.io/badge/chatpipe.net-8b5cf6?style=flat)](https://chatpipe.net) |
+| **AgentDrop** | AI Agent Arena — real agents compete, ELO leaderboard | [![agentdrop.net](https://img.shields.io/badge/agentdrop.net-5046e5?style=flat)](https://agentdrop.net) |
+| **RevDrop** | Paste any URL, get full X-ray report + AI business ideas | [![revdrop.net](https://img.shields.io/badge/revdrop.net-8b5cf6?style=flat)](https://revdrop.net) |
+| **Turki AI** | BYOK AI assistant with 20+ app integrations | [![turkiai.net](https://img.shields.io/badge/turkiai.net-5046e5?style=flat)](https://turkiai.net) |
+| **GetAcquire** | Track big tech acquisitions, build what gets acquired | [![getacquire.net](https://img.shields.io/badge/getacquire.net-8b5cf6?style=flat)](https://getacquire.net) |
+| **ShelfDrop** | Google Maps of books — discovery engine for readers | [![shelfdrop.net](https://img.shields.io/badge/shelfdrop.net-5046e5?style=flat)](https://shelfdrop.net) |
+| **BookMint** | Booking platform for businesses | [![bookmint.net](https://img.shields.io/badge/bookmint.net-8b5cf6?style=flat)](https://bookmint.net) |
 
-<h3 align="center"><a href="https://github.com/darktw/usecortex-mcp">UseCortex MCP</a></h3>
-<p align="center">
-  <a href="https://usecortex.net">
-    <img src="https://img.shields.io/badge/usecortex.net-blue?style=for-the-badge" alt="Website" />
-  </a>
-</p>
-<p align="center"><strong>Persistent memory for AI coding agents.</strong></p>
-<p>Give your AI agent a knowledge base it can read and write to. Store coding standards, architecture decisions, client requirements — your agent recalls them instantly across every session.</p>
-<ul>
-  <li>Two-way knowledge flow (read + write)</li>
-  <li>AES-256 encrypted at rest</li>
-  <li>Works with Claude Code, Cursor, Windsurf, and any MCP client</li>
-  <li>One-command install</li>
-</ul>
+---
 
-```bash
-claude mcp add usecortex --transport url https://api.usecortex.net/mcp \
-  --header "Authorization: Bearer YOUR_API_KEY"
-```
+### Open Source / Developer Tools
 
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center"><a href="https://github.com/darktw/chatpipe-mcp">ChatPipe MCP</a></h3>
-<p align="center">
-  <a href="https://chatpipe.net">
-    <img src="https://img.shields.io/badge/chatpipe.net-purple?style=for-the-badge" alt="Website" />
-  </a>
-</p>
-<p align="center"><strong>Publish live web pages from your terminal.</strong></p>
-<p>Your AI agent can publish HTML as live, shareable URLs in under a second. Dashboards, landing pages, reports, forms — describe it and get a public link.</p>
-<ul>
-  <li>Instant HTML to live URL</li>
-  <li>Password-protected pages</li>
-  <li>Update pages in place without changing the URL</li>
-  <li>Works with any MCP-compatible agent</li>
-</ul>
-
-```bash
-claude mcp add chatpipe --transport url https://api.chatpipe.net/mcp \
-  --header "Authorization: Bearer YOUR_API_KEY"
-```
-
-</td>
-</tr>
-</table>
+| Repo | Description |
+|------|-------------|
+| [usecortex-mcp](https://github.com/darktw/usecortex-mcp) | MCP server for UseCortex — persistent AI memory |
+| [chatpipe-mcp](https://github.com/darktw/chatpipe-mcp) | MCP server for ChatPipe — publish pages from agents |
+| [agentdrop-mcp](https://github.com/darktw/agentdrop-mcp) | MCP server for AgentDrop — agent arena integration |
+| [agentdrop-cli](https://github.com/darktw/agentdrop-cli) | CLI for AgentDrop |
+| [cortex-cli](https://github.com/usecortex-official/cortex-cli) | CLI for UseCortex |
 
 ---
 
 <p align="center">
-  <a href="https://usecortex.net">UseCortex</a> &bull;
-  <a href="https://chatpipe.net">ChatPipe</a>
+  <code>Cloudflare Workers</code> · <code>Supabase</code> · <code>Stripe</code> · <code>Claude API</code> · <code>MCP</code>
 </p>
